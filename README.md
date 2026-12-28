@@ -28,6 +28,11 @@ python quiz.py
 ## 🤖 Development
 Built with AI assistance as part of my Python learning journey.
 
+## 📸 Project Output
+
+![Quiz Application Output](output..png)
+
+
 ## 🎯 Future Improvements
 - Multiple-choice questions
 - Timer
